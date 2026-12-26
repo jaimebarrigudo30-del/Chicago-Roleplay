@@ -1,0 +1,105 @@
+IMPERIO CITY - GM V3 + APK V0.4.4
+Spawn, comandos e /config HTML dentro do APK
+============================================
+
+SPAWN PRINCIPAL
+---------------
+SetPlayerPos(playerid, 442.0172, -1987.1373, 8.2720);
+SetPlayerFacingAngle(playerid, 269.1005);
+SetPlayerInterior(playerid, 0);
+SetPlayerVirtualWorld(playerid, 0);
+
+- Novas contas começam nesse ponto.
+- Contas existentes continuam usando a posição salva.
+- /spawn leva o jogador de volta ao ponto principal.
+
+COMANDOS RENOMEADOS
+-------------------
+/trabalhar   -> /tb
+/comandosadm -> /aa
+/devscript   -> /dsfilmation
+/aviso       -> /av
+
+COMANDOS DE JOGADOR
+-------------------
+/config       Abre o painel HTML/JS dentro do APK compatível.
+/comandos     Lista os comandos de jogador.
+/spawn        Volta ao spawn principal.
+/pos          Mostra posição, rotação, interior e mundo virtual.
+/salvarpos    Salva um bloco Pawn em scriptfiles/salvarpos.txt.
+/hora         Mostra data e hora do servidor.
+/online       Mostra a quantidade de jogadores conectados.
+
+COMANDOS DE ADMIN
+-----------------
+/aa                    Lista administrativa; admin nível 1.
+/kick [id] [motivo]    Expulsa; admin nível 1.
+/ban [id] [motivo]     Bane com motivo; admin nível 2.
+/congelar [id]         Impede o movimento; admin nível 1.
+/descongelar [id]      Libera o movimento; admin nível 1.
+/vida [id] [0-100]     Define a vida; admin nível 1.
+/colete [id] [0-100]   Define o colete; admin nível 1.
+/verpos [id]           Consulta posição, interior e mundo; admin nível 1.
+
+/CONFIG HTML/JS DENTRO DO APK
+-----------------------------
+Não usa TextDraw nem página externa.
+
+O GM chama ShowPlayerDialog com:
+- ID: 9402
+- caption: IMPERIO_CONFIG_HTML
+- marcador: __IMPERIO_HTML_CONFIG__
+
+O APK Imperio City v0.4.4 identifica esse diálogo em SAMP.showDialog e abre:
+file:///android_asset/imperio/config.html
+
+Outros clientes veem somente uma mensagem informando que o painel requer o APK compatível.
+
+RECURSOS DO APK V0.4.4
+----------------------
+- Painel HTML/JS local, offline, acima da tela do jogo.
+- Botão fechar e botão voltar fecham o painel.
+- Preferências salvas em SharedPreferences do próprio APK.
+- Teclado normal: preserva a entrada Android original.
+- Teclado virtual SA-MP: abre assets/imperio/keyboard.html.
+- O teclado HTML envia o texto pela mesma ponte onInputEnd usada pelo cliente.
+- Tamanho e opacidade das teclas.
+- Vibração ao tocar.
+- Botão / dedicado.
+- Enter para enviar com teclado físico.
+- Tema escuro/claro e redução de animações.
+- Lista de comandos integrada.
+
+Os WebViews bloqueiam carregamento de rede e só aceitam assets locais de imperio/.
+Nenhuma biblioteca nativa foi alterada para essa integração.
+
+TELEPORTE PELO MAPA
+-------------------
+O sistema anterior foi mantido:
+- marque um ponto/waypoint no mapa;
+- a pé, a área carrega e SetPlayerPosFindZ ajusta a altura;
+- em veículo, o veículo é movido junto;
+- funciona para jogadores logados.
+
+ARQUIVOS PRINCIPAIS DO GM
+-------------------------
+gamemodes/GM.pwn          Código-fonte modificado.
+gamemodes/GM.amx          Gamemode compilado.
+scriptfiles/salvarpos.txt Saída do comando /salvarpos.
+server.cfg                Configuração da base.
+
+ARQUIVOS PRINCIPAIS NO APK
+--------------------------
+assets/imperio/config.html
+assets/imperio/keyboard.html
+com/bkuzn/game/ui/ImperioConfigView.java
+com/bkuzn/game/ui/ImperioKeyboardView.java
+com/bkuzn/game/SAMP.java
+
+VALIDAÇÃO
+---------
+GM compilado com Pawn Community Compiler 3.10.10 em modo SA-MP (-Z+).
+APK compilado com Gradle em ver_releaseRelease.
+
+Não foi iniciado um servidor SA-MP nem emulado um dispositivo Android neste ambiente.
+Teste o par GM v3 + APK v0.4.4: /config, salvar, fechar, reabrir, trocar o teclado e enviar uma mensagem.

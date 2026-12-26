@@ -1,0 +1,15 @@
+.gradle/
+local.properties
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.idea/
+.DS_Store
+
+.backup-*/
+*.log
+ccam_process.txt
+local.properties
+.backup-*

@@ -1,0 +1,1 @@
+PROTÓTIPO INCOMPLETO: não publicar, não instalar sobre produção. Apenas v107 anterior foi executado no Android; estas mudanças de BCUI não foram. GPS/destino desativados. HUD/voz, mapa, armas, controles e demais sistemas precisam de integração e testes.

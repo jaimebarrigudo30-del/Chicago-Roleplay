@@ -1,0 +1,9 @@
+Correção de carregamento aplicada:
+- hooks.cpp normaliza os caminhos case-sensitive dos IMG do TEXDB.
+- MainActivity só libera JOGAR com gta3.img, gta_int.img, player.img e SAMP/gta.dat válidos.
+- InstallActivity valida os mesmos IMG, SAMP/gta.dat e a fonte da interface.
+
+Build planejado:
+./gradlew :app:assembleDebug --stacktrace
+
+Observação: a validação funcional em dispositivo/emulador depende de ambiente Android disponível e do cache externo do jogo.

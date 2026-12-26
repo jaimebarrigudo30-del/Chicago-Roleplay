@@ -1,0 +1,61 @@
+// Remocao pontual da antiga prefeitura/praca de r14_praca.
+// Nao altera modelos de terreno natural nem palmeiras do mapa.
+stock RemoverPracaPrefeituraIC(playerid)
+{
+    RemoveBuildingForPlayer(playerid, 15861, 869.03000, -1135.03000, 26.16720, 0.50); // bcf_lod
+    RemoveBuildingForPlayer(playerid, 15818, 810.40000, -1115.70000, -5.10000, 0.50); // bcp_lodp_a
+    RemoveBuildingForPlayer(playerid, 15820, 876.20000, -1215.90000, -5.10000, 0.50); // bcp_lodp_c
+    RemoveBuildingForPlayer(playerid, 15819, 810.40000, -1215.90000, -5.10000, 0.50); // bcp_lodp_d
+    RemoveBuildingForPlayer(playerid, 15862, 876.20000, -1134.10000, -5.10000, 0.50); // bcf_lodchao
+    RemoveBuildingForPlayer(playerid, 17951, 819.77000, -1098.88000, 4.07455, 0.50); // bcp_lod558c
+    RemoveBuildingForPlayer(playerid, 17955, 828.07000, -1168.14000, 2.11597, 0.50); // LODbRIOland1150c
+    RemoveBuildingForPlayer(playerid, 17957, 819.72000, -1215.87000, 4.67544, 0.50); // bcp_lod1299c
+    RemoveBuildingForPlayer(playerid, 15850, 869.03442, -1135.03369, 26.16717, 0.50); // bcf_branco
+    RemoveBuildingForPlayer(playerid, 15851, 869.03442, -1154.11157, 16.05999, 0.50); // bcf_preto
+    RemoveBuildingForPlayer(playerid, 17950, 819.76733, -1098.87646, 4.07455, 0.50); // bcp_land558c
+    RemoveBuildingForPlayer(playerid, 17954, 828.07227, -1168.14441, 2.11597, 0.50); // bRIOland1150c
+    RemoveBuildingForPlayer(playerid, 17956, 819.71777, -1215.86865, 4.67544, 0.50); // bcp_land1299c
+    RemoveBuildingForPlayer(playerid, 14197, 910.05127, -1126.04883, 2.28644, 0.50); // kw_pole_cent01
+    RemoveBuildingForPlayer(playerid, 14197, 910.05127, -1137.68262, 2.28644, 0.50); // kw_pole_cent01
+    RemoveBuildingForPlayer(playerid, 14197, 910.05127, -1149.31641, 2.28644, 0.50); // kw_pole_cent01
+    RemoveBuildingForPlayer(playerid, 14196, 909.18311, -1085.84473, 2.14425, 0.50); // kw_pole_long
+    RemoveBuildingForPlayer(playerid, 14196, 844.80334, -1086.72876, 2.14425, 0.50); // kw_pole_long
+    RemoveBuildingForPlayer(playerid, 14196, 884.78284, -1086.72876, 2.14425, 0.50); // kw_pole_long
+    RemoveBuildingForPlayer(playerid, 17958, 744.78894, -1200.86694, 5.87449, 0.50); // bcp_anoc225c
+    RemoveBuildingForPlayer(playerid, 15836, 833.08618, -1200.04321, 2.18477, 0.50); // bcp_anoc226
+    RemoveBuildingForPlayer(playerid, 17959, 751.17139, -1072.64404, 3.60605, 0.50); // bcp_anoc233c
+    RemoveBuildingForPlayer(playerid, 15838, 834.49048, -1080.43384, 4.11400, 0.50); // bcp_anoc234
+    RemoveBuildingForPlayer(playerid, 17960, 920.01807, -1184.08618, 3.69457, 0.50); // bcp_anoc243c
+    RemoveBuildingForPlayer(playerid, 17961, 777.45422, -1062.29395, 3.44558, 0.50); // bcp_anoc246c
+    RemoveBuildingForPlayer(playerid, 15810, 845.20000, -1160.50000, -5.10000, 0.50); // bcp_agua
+    RemoveBuildingForPlayer(playerid, 15806, 851.20000, -1171.80000, -5.10000, 0.50); // bcp_borda
+    RemoveBuildingForPlayer(playerid, 15807, 810.50000, -1170.50000, -5.10000, 0.50); // bcp_branco_ad
+    RemoveBuildingForPlayer(playerid, 15808, 876.20000, -1215.60000, -5.10000, 0.50); // bcp_branco_c
+    RemoveBuildingForPlayer(playerid, 15803, 876.00000, -1216.00000, -5.10000, 0.50); // bcp_dais_c
+    RemoveBuildingForPlayer(playerid, 15809, 850.40000, -1173.80000, -5.10000, 0.50); // bcp_grama
+    RemoveBuildingForPlayer(playerid, 15804, 851.40000, -1157.50000, -5.10000, 0.50); // bcp_grega
+    RemoveBuildingForPlayer(playerid, 15812, 851.10000, -1171.80000, -5.10000, 0.50); // bcp_neon
+    RemoveBuildingForPlayer(playerid, 15811, 856.60000, -1169.30000, -5.10000, 0.50); // bcp_ouro
+    RemoveBuildingForPlayer(playerid, 15800, 810.40000, -1116.10000, -5.10000, 0.50); // bcp_piso_a
+    RemoveBuildingForPlayer(playerid, 15802, 876.20000, -1215.90000, -5.10000, 0.50); // bcp_piso_c
+    RemoveBuildingForPlayer(playerid, 15801, 810.40000, -1215.90000, -5.10000, 0.50); // bcp_piso_d
+    RemoveBuildingForPlayer(playerid, 15805, 851.40000, -1157.50000, -5.10000, 0.50); // bcp_preto
+    RemoveBuildingForPlayer(playerid, 15813, 812.00000, -1088.00000, -5.10000, 0.50); // bcp_rosacea
+    RemoveBuildingForPlayer(playerid, 15814, 876.00000, -1215.20000, -5.10000, 0.50); // bcp_tela
+    RemoveBuildingForPlayer(playerid, 15859, 869.00000, -1163.20000, -5.10000, 0.50); // bcf_agua
+    RemoveBuildingForPlayer(playerid, 15860, 869.00000, -1164.40000, -5.10000, 0.50); // bcf_bandeira
+    RemoveBuildingForPlayer(playerid, 15863, 877.30000, -1134.80000, -5.10000, 0.50); // bcf_borda
+    RemoveBuildingForPlayer(playerid, 15854, 869.00000, -1144.50000, -5.10000, 0.50); // bcf_cupula
+    RemoveBuildingForPlayer(playerid, 15858, 869.60000, -1136.80000, -5.10000, 0.50); // bcf_grama
+    RemoveBuildingForPlayer(playerid, 15857, 876.20000, -1134.10000, -5.10000, 0.50); // bcf_grega
+    RemoveBuildingForPlayer(playerid, 15855, 877.30000, -1134.80000, -5.10000, 0.50); // bcf_neon
+    RemoveBuildingForPlayer(playerid, 15852, 877.30000, -1134.20000, -5.10000, 0.50); // bcf_ouro
+    RemoveBuildingForPlayer(playerid, 15856, 876.20000, -1134.10000, -5.10000, 0.50); // bcf_piso
+    RemoveBuildingForPlayer(playerid, 15853, 869.00000, -1137.90000, -5.10000, 0.50); // bcf_vidro
+    RemoveBuildingForPlayer(playerid, 17962, 843.15000, -1151.35000, 0.00000, 0.50); // r14_rodape
+    RemoveBuildingForPlayer(playerid, 14195, 826.91295, -1253.90000, 1.99809, 0.50); // kw_pole_prrnd
+    RemoveBuildingForPlayer(playerid, 14195, 843.46763, -1253.90000, 2.02671, 0.50); // kw_pole_prrnd
+    RemoveBuildingForPlayer(playerid, 14195, 913.65000, -1182.60936, 1.90142, 0.50); // kw_pole_prrnd
+    RemoveBuildingForPlayer(playerid, 14195, 913.65000, -1166.02266, 1.88939, 0.50); // kw_pole_prrnd
+    return 1;
+}

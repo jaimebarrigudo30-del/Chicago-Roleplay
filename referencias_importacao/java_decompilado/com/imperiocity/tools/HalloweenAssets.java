@@ -1,0 +1,12 @@
+package com.imperiocity.tools;
+
+/* loaded from: classes14.dex */
+final class HalloweenAssets {
+    static final String[] NAMES = {"rghw_00.dff", "rghw_00v.dff", "rghw_01.dff", "rghw_01v.dff", "rghw_02.dff", "rghw_02v.dff", "rghw_03.dff", "rghw_03v.dff", "rghw_lod.dff", "rghw_hall.col"};
+    static final String[] OLD = {"bd4ef7d3be9b31bdedd600fcb7bf81875c874f50dc1cae78ccacdfb3092ccaf1", "2188ca7e9f25356b6848b3e7a3175293b35b74083dab9154f8486df83e4f6ec3", "fa23962f9ad9d105e92b659bcf4a2870bac66fce07475101911a85efa71d871e", "676c4daade8641af32d85ccced60cac410b51a6b2bad7bcfa8b90117d483eb86", "dd3efd502feb575171177e5f478e147e86cdd0c532f11e8df40788c35da570c4", "42101cb785fc012ac97cdb99a2f25da81124d2d52d19b1abe8507a75909f2d81", "3bc64d25cff1a8049ab6bd09a38a6a941196a6c2740d7b38f96b248afa961bfd", "0c3c335c494a4ff73d5a6ed65b8f5e0e4bc1addaebb30227f06ec24f7a115580", "21984b6307bbdf5250689dbd77f4c4c65f85b87dc7cd31d808df2d71e8eea5e5", "1fc2ca4d2a5839fbe77a173767c1f00b3776de0d5d3e444690e3615e695d252e"};
+    static final String[] NEW = {"982d893102d62fba85ae5404f9d78340765aa261feb0731161f04a5a672eddeb", "1cabe81cad578503a42e8cdd92269ab21df857fef0f0b703c64f46f52738e337", "cbf929b9eea7a082c68f174fca6fca69a01406f2cd65c8095932007227569ce9", "cf03ebdf246b3b9860368c03149bfd85ece42d788e5e1196fde84121a5463746", "1eea7ea0442588a0f3f23c3361ca771f9edf054985def1827d0e7b8a6dfc2323", "ede71cdefa05bfeae236dcc201e905a87590cced2cf8c8c3f06febd3b0a56ad3", "857ee37b163c46ee4176a4de5fac6950dcbbee491a7cf9edffd3ff539a68be2e", "b11d8716cb470b23a6fc7b0f30a4590bc0ae0de75f876826722e5c9b9c64d0e4", "b72d0de2e9eedf2b78b21e66b00ba128020957cb970ff568e8f975255ccd898f", "44e5a2ec29a4441805eff139d1de549a5ed2c50fa09c04ba5b5780e498c1c385"};
+    static final int[] SIZE = {1308672, 690176, 1617920, 212992, 514048, 71680, 976896, 149504, 1056768, 325632};
+
+    HalloweenAssets() {
+    }
+}

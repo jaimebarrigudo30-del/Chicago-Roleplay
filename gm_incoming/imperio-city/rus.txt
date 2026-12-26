@@ -1,0 +1,5 @@
+gamemodes/GM.pwn(2857) : íåïðàâèëüíàÿ òàáóëÿöèÿ
+gamemodes/GM.pwn(512) : èäåíòèôèêàòîð íå èñïîëüçóåòñÿ: "AceAjusteIC"
+include\a_samp.inc(265) : èäåíòèôèêàòîð íå èñïîëüçóåòñÿ: "SAMP_INCLUDES_VERSION"
+Pawn compiler 3.2.3664	 	 	Copyright (c) 1997-2016, ITB CompuPhase
+

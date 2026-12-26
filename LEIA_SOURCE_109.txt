@@ -1,0 +1,18 @@
+IMPERIO CITY - SOURCE NEXION 109 (MIGRACAO PARCIAL)
+
+Projeto editavel correspondente as alteracoes reunidas para o APK de teste 109.
+Pacote isolado: com.imperio.city.migracao; servidor: 172.96.140.62:3958.
+Inclui modificacoes experimentais de HUD, chat, radar, BCUI/dialogos e velocimetro,
+cache CL1 isolado e protecoes de colisao/streaming/RLE. GPS nao foi incluido.
+
+Essa migracao nao esta concluida nem validada integralmente no Android ou na GM
+instalada. Inventario 3D/camera, lojas, voz/sons e demais funcoes seguem pendentes.
+Nao publicar este projeto como versao final nem substituir dados/cache de producao.
+O instalador usa o ZIP CL1 conhecido; nao conhece remocoes feitas no seu celular.
+
+A source compila com JDK 21, Android SDK 36, NDK 26.2.11394342, CMake 3.22.1
+e Gradle Wrapper. O APK 109 anterior foi assinado com chave debug de teste; a
+chave privada do produto NAO esta neste ZIP. A assinatura de producao, package e
+JNI exigem revisao antes de qualquer publicacao.
+Arquivos originais conflitantes de referencia estao em referencias_importacao/;
+nao sobrescreva configuracoes do jogo sem verificar compatibilidade.

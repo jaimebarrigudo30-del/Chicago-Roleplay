@@ -1,0 +1,22 @@
+{
+  "arquivos": [
+    "scache_small.txt",
+    "data/360Default1280x720.cfg",
+    "data/360Default960x720.cfg",
+    "data/TouchDefaultPhoneWidescreen2.cfg",
+    "data/fonts.dat",
+    "data/TouchDefaultTabletWidescreen.cfg",
+    "data/handling.cfg",
+    "data/TouchDefaultTablet4x3.cfg",
+    "data/TouchDefaultPhone3x2.cfg",
+    "data/TouchDefaultPhoneWidescreen.cfg",
+    "data/ShopUVs.dat",
+    "Text/american.gxt",
+    "scache_small_low.txt",
+    "settings.ini",
+    "assetfile.txt",
+    "Textures/fonts/RussianFont.met",
+    "scache.txt"
+  ],
+  "explicacao": "Originais Nexion preservados em assets/; cópias do Império neste diretório são somente referência, ainda não escolhidas nem integradas."
+}
