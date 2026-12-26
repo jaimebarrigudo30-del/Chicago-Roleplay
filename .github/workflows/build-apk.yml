@@ -1,17 +1,18 @@
-name: Compilar APK
+
+name: CHICAGO ROLEPLAY - APK
 
 on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Baixar arquivos do repositório
+      - name: Baixar arquivos do repositorio
         uses: actions/checkout@v4
 
       - name: Instalar Java 17
@@ -34,15 +35,22 @@ jobs:
             "ndk;26.2.11394342" \
             "cmake;3.22.1"
 
-      - name: Compilar APK de teste
+      - name: Compilar APK
         run: |
           sed -i 's/\r$//' gradlew
           chmod +x gradlew
           ./gradlew --no-daemon assembleDebug
 
-      - name: Salvar APK para download
-        uses: actions/upload-artifact@v4
+      - name: Preparar APK
+        run: |
+          mkdir -p release
+          cp app/build/outputs/apk/debug/*.apk release/CHICAGO-ROLEPLAY.apk
+
+      - name: Publicar APK no Releases
+        uses: softprops/action-gh-release@v2
         with:
-          name: apk-debug
-          path: app/build/outputs/apk/debug/*.apk
-          if-no-files-found: error
+          tag_name: "chicago-v1.0.${{ github.run_number }}"
+          name: "CHICAGO ROLEPLAY APK"
+          body: "Download oficial do instalador CHICAGO ROLEPLAY."
+          files: release/CHICAGO-ROLEPLAY.apk
+          make_latest: true
