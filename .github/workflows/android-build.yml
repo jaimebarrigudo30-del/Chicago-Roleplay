@@ -1,9 +1,10 @@
+
 name: Android APK
 
 on:
   workflow_dispatch:
   push:
-    branches: [ "main", "master" ]
+    branches: ["main", "master"]
 
 permissions:
   contents: read
@@ -25,17 +26,15 @@ jobs:
           java-version: '17'
           cache: gradle
 
-       - name: Configurar Android SDK
+      - name: Configurar Android SDK
         uses: android-actions/setup-android@v4
         with:
-          accept-android-sdk-licenses: true
-          log-accepted-android-sdk-licenses: false
           packages: platform-tools
 
       - name: Instalar SDK, NDK e CMake
         run: |
+          yes | sdkmanager --licenses
           sdkmanager "platform-tools" "platforms;android-36" "build-tools;34.0.0" "ndk;26.2.11394342" "cmake;3.22.1"
-          
 
       - name: Dar permissão ao Gradle Wrapper
         run: chmod +x ./gradlew
